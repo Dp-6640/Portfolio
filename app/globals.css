@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+/* ── 3D browser mockup tilt ─────────────────────────────────────────────── */
+.card-3d {
+  transform: perspective(1100px) rotateX(4deg) rotateY(-8deg);
+  transition:
+    transform 0.55s cubic-bezier(0.23, 1, 0.32, 1),
+    box-shadow 0.55s cubic-bezier(0.23, 1, 0.32, 1);
+  will-change: transform;
+  box-shadow:
+    6px 12px 32px -4px rgba(0, 0, 0, 0.10),
+    2px 4px 8px -2px rgba(0, 0, 0, 0.06);
+}
+
+.card-3d:hover {
+  transform: perspective(1100px) rotateX(0deg) rotateY(0deg) translateY(-6px);
+  box-shadow:
+    0 28px 64px -12px rgba(0, 0, 0, 0.18),
+    0 8px 24px -6px rgba(0, 0, 0, 0.10);
+}
+
+@media (prefers-color-scheme: dark) {
+  .card-3d {
+    box-shadow:
+      6px 12px 32px -4px rgba(0, 0, 0, 0.50),
+      2px 4px 8px -2px rgba(0, 0, 0, 0.35);
+  }
+  .card-3d:hover {
+    box-shadow:
+      0 28px 64px -12px rgba(0, 0, 0, 0.72),
+      0 8px 24px -6px rgba(0, 0, 0, 0.50);
+  }
+}
+
+/* ── Flat card (work page grid) ─────────────────────────────────────────── */
+.card-flat {
+  transition:
+    transform 0.3s cubic-bezier(0.23, 1, 0.32, 1),
+    box-shadow 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+  box-shadow:
+    0 2px 8px -2px rgba(0, 0, 0, 0.08),
+    0 1px 3px -1px rgba(0, 0, 0, 0.04);
+}
+
+.card-flat:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 16px 40px -8px rgba(0, 0, 0, 0.14),
+    0 4px 12px -4px rgba(0, 0, 0, 0.08);
+}
+
+@media (prefers-color-scheme: dark) {
+  .card-flat {
+    box-shadow:
+      0 2px 8px -2px rgba(0, 0, 0, 0.40),
+      0 1px 3px -1px rgba(0, 0, 0, 0.25);
+  }
+  .card-flat:hover {
+    box-shadow:
+      0 16px 40px -8px rgba(0, 0, 0, 0.60),
+      0 4px 12px -4px rgba(0, 0, 0, 0.40);
+  }
+}
+
+/* ── Hero radial glow ────────────────────────────────────────────────────── */
+.hero-glow::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse 70% 50% at 50% 0%,
+    rgba(99, 102, 241, 0.08) 0%,
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  .hero-glow::before {
+    background: radial-gradient(
+      ellipse 70% 50% at 50% 0%,
+      rgba(99, 102, 241, 0.12) 0%,
+      transparent 70%
+    );
+  }
+}

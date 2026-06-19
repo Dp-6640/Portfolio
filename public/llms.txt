@@ -1,0 +1,61 @@
+# Devendra Patil — Full Stack Developer
+
+> Results-driven Full Stack Developer based in Mumbai, India with 4+ years of experience building high-performance WordPress websites, React applications, Python APIs, and landing pages.
+
+## Contact
+
+- Email: patildevendrar@gmail.com
+- Phone: +91 98909 06829
+- Location: Mumbai, India
+
+## About
+
+Devendra Patil is a Full Stack Developer proficient in React.js, Python, FastAPI, PHP, JavaScript, and responsive front-end development. He has a proven track record of delivering measurable performance improvements, securing production environments, and collaborating cross-functionally with design, content, and stakeholder teams. Familiar with AI-assisted development workflows (Cursor IDE, GitHub Copilot, ChatGPT, Claude) and Figma-based design handoff.
+
+## Experience
+
+- Web Developer at LG Home Comfort, Mumbai (Jan 2026 – Present): WordPress site maintenance, reusable theme templates, Figma-to-code landing pages, front-end performance optimisation.
+- Full Stack Developer at GoAhead Digital, Mumbai (Jul 2023 – Jan 2026): React.js, Python, FastAPI, WordPress, REST APIs, Figma handoff, PageSpeed optimisation, WAF security hardening.
+- SDE Intern at Gradeup Assignment, Mumbai Remote (Dec 2022 – Jun 2023): Python backend, REST APIs, SQL optimisation, CI/CD.
+- Web Development Intern at Shahu Technologies, Mumbai (Jan 2022 – Jun 2022): WordPress, PHP migration, Docker dev environments.
+
+## Client Websites Built (29 total)
+
+Full gallery at /work. Selected examples by industry:
+
+- Tourism & Travel: Art Deco Walking Tours (artdecowalkingtours.com), Eternal City Tours (eternal-city-tours.it)
+- Transport: Ride Black UK (rideblack.uk), M4 Roadside (m4roadside.com)
+- Professional Services: MTA Accountants (mtaaccountants.co.uk), Nunez Law Offices (nunezlawoffices.com)
+- Construction & Home: VSA Construction (vsaconstruction.com), Highway Masters Paving (highwaymasterspaving.com), Remodart (remodart.com), MI Kitchen Design (mikitchendesign.com), Sliding Doors Repair FL (slidingdoorsrepairfl.com)
+- Wellness & Health: Revive Therapy Spa (revivetherapyspa.com), Good Back Care (goodbackcare.com), Caramel Tan ATX (carameltanatx.com), AA Breastfeeding (aabreastfeeding.com)
+- Events & Entertainment: Seabreeze Bouncers (seabreezebouncers.com), Infinity Wedding DJ (infinityweddingdj.com), Suns Out Buns Out Pools (sunsoutbunsoutpools.com)
+- Automotive: Sterling Tyres (sterlingtyres.co.uk), The Detail Docs (thedetaildocs.net), M4 Roadside (m4roadside.com)
+- Retail & E-Commerce: Virginia Vapes (virginiavapes.com), Lehigh Furniture (lehighfurniture.com), Display Group Inc (displaygroupinc.com), Butler & Rose (butlerandrose.com)
+- Security: Brave Warrior Security (bravewarriorsecurity.com), FSCCO (fscco.uk)
+- Cleaning & Landscaping: Cleanify Pros (cleanifypros.ca), Elite Horticulture (elitehorticulture.com), Trash Can Cleaning Solutions (trashcancleaningsolutions.com)
+
+## Technical Skills
+
+- Languages: Python, JavaScript (ES6+), PHP, HTML5, CSS3, SQL, TypeScript
+- Frameworks: React.js, FastAPI, Flask, Django, WordPress, WooCommerce
+- Frontend & Design: Tailwind CSS, Responsive UI, Figma handoff, WCAG accessibility
+- Databases: MySQL, MongoDB
+- APIs: REST APIs, webhooks, third-party integrations
+- DevOps: Git, Docker, CI/CD pipelines, NPM, AWS
+- AI Tools: Cursor IDE, GitHub Copilot, LangChain, Hugging Face
+
+## Selected Personal Projects
+
+- Medical Chatbot (RAG + Transformers): LangChain + Hugging Face, WordPress REST API integration, 35% improvement in response relevance.
+- Web Scraper & ETL Dataset Pipeline: Python-based LLM fine-tuning corpus generation.
+- E-Commerce Semantic Search API: Vector embeddings + ANN retrieval for product search.
+- Arduino Smart Street Light (IoT): Microcontroller automation with cloud telemetry.
+
+## Education
+
+- B.Tech., Computer Engineering — VOGCE, University of Mumbai (2019–2023)
+- Diploma, Computer Engineering — VESP, MSBTE (2016–2019)
+
+## Machine-Readable Resume
+
+Full structured resume JSON: /api/ai-resume
