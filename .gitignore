@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# design checks, screenshots and the raw proof captures (the page uses public/img and lib/proof.json)
+/.taste-skill/
+/shots/
+/tools/proof/out/
+/.playwright-mcp/

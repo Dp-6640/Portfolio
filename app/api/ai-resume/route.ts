@@ -1,17 +1,18 @@
-import { allProjects } from "@/lib/projects";
+import { sites, listings, gbpTotals, lighthouse, where, checked } from "@/lib/data";
 
 export const dynamic = "force-static";
 
 const resume = {
   meta: {
     generated: new Date().toISOString(),
-    source: "https://dp-portfolio.vercel.app",
+    source: "https://devendra-patil.vercel.app",
+    checked,
     format_version: "1.0",
   },
   person: {
     name: "Devendra Patil",
     alias: "Dp",
-    title: "Full Stack Developer | Frontend Developer | Backend Developer",
+    title: "Web Developer: websites, local SEO and Google Business Profiles for local businesses",
     location: "Mumbai, India",
     phone: "+91 98909 06829",
     email: "patildevendrar@gmail.com",
@@ -81,13 +82,20 @@ const resume = {
       tech: ["WordPress", "PHP", "Docker", "Security"],
     },
   ],
-  client_projects: allProjects.map((p) => ({
-    title: p.title,
-    description: p.description,
-    url: p.href,
-    category: p.category,
-    tags: p.tags,
+  services: ["Website design and build (WordPress with Elementor, Shopify, Wix)", "Google Business Profile setup and optimisation", "Local SEO: titles, LocalBusiness and FAQ schema, sitemaps, Search Console", "Fixes and speed work on existing sites"],
+  client_sites: sites.map((s) => ({
+    name: s.name,
+    url: s.url,
+    business: where(s),
+    platform: s.platform,
+    lighthouse_mobile: lighthouse[s.domain]?.mobile ?? null,
   })),
+  google_business_profiles: {
+    count: gbpTotals.count,
+    reviews: gbpTotals.reviews,
+    ratings: `${gbpTotals.minRating} to ${gbpTotals.maxRating}`,
+    listings: listings.map((l) => ({ business: l.name, category: l.category, rating: l.rating, reviews: l.reviews, maps: l.mapsUrl })),
+  },
   personal_projects: [
     {
       title: "LG City Manager — WordPress Plugin",

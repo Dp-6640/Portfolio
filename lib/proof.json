@@ -1,0 +1,519 @@
+{
+  "checked": "2026-12-16",
+  "gbp": [
+    {
+      "domain": "revivetherapyspa.com",
+      "name": "Revive Therapy Massage & Spa",
+      "rating": 4.9,
+      "reviews": 702,
+      "category": "Massage therapist",
+      "mapsUrl": "https://maps.google.com/?cid=17526273390334613536"
+    },
+    {
+      "domain": "virginiavapes.com",
+      "name": "Virginia Vapes & Tobacco",
+      "rating": 4.9,
+      "reviews": 570,
+      "category": "Vaporizer store",
+      "mapsUrl": "https://maps.google.com/?cid=15668633865896640102"
+    },
+    {
+      "domain": "goodbackcare.com",
+      "name": "Southeastern Chiropractic and Healthcare - Market St.",
+      "rating": 4.9,
+      "reviews": 387,
+      "category": "Chiropractor",
+      "mapsUrl": "https://maps.google.com/?cid=374162308813018981"
+    },
+    {
+      "domain": "cleanifypros.ca",
+      "name": "CleanifyPros",
+      "rating": 5,
+      "reviews": 259,
+      "category": "House cleaning service",
+      "mapsUrl": "https://maps.google.com/?cid=13088173138933530308"
+    },
+    {
+      "domain": "fscco.uk",
+      "name": "Four Seasons Catering",
+      "rating": 4.9,
+      "reviews": 147,
+      "category": "Caterer",
+      "mapsUrl": "https://maps.google.com/?cid=10979425184325955176"
+    },
+    {
+      "domain": "sunsoutbunsoutpools.com",
+      "name": "Suns Out Buns Out Pools",
+      "rating": 4.9,
+      "reviews": 145,
+      "category": "Pool cleaning service",
+      "mapsUrl": "https://maps.google.com/?cid=12709289997060013368"
+    },
+    {
+      "domain": "eternal-city-tours.it",
+      "name": "Eternal City Tours – Private Golf Cart Tours Rome",
+      "rating": 4.8,
+      "reviews": 130,
+      "category": "Sightseeing tour operator",
+      "mapsUrl": "https://maps.google.com/?cid=17885323188745771418"
+    },
+    {
+      "domain": "mikitchendesign.com",
+      "name": "MI Kitchen Design",
+      "rating": 5,
+      "reviews": 78,
+      "category": "Kitchen remodeler",
+      "mapsUrl": "https://maps.google.com/?cid=3141203326438557612"
+    },
+    {
+      "domain": "m4roadside.com",
+      "name": "M4 RoadSide Assistance",
+      "rating": 4.8,
+      "reviews": 69,
+      "category": "Towing service",
+      "mapsUrl": "https://maps.google.com/?cid=8495121575227883139"
+    },
+    {
+      "domain": "seabreezebouncers.com",
+      "name": "Sea Breeze Bouncers",
+      "rating": 5,
+      "reviews": 58,
+      "category": "Party equipment rental service",
+      "mapsUrl": "https://maps.google.com/?cid=11620959888965035317"
+    },
+    {
+      "domain": "butlerandrose.com",
+      "name": "Butler & Rose Jewellers",
+      "rating": 5,
+      "reviews": 54,
+      "category": "Jeweler",
+      "mapsUrl": "https://maps.google.com/?cid=5080320595973721264"
+    },
+    {
+      "domain": "mtaaccountants.co.uk",
+      "name": "MTA Accountants",
+      "rating": 5,
+      "reviews": 33,
+      "category": "Accountant",
+      "mapsUrl": "https://maps.google.com/?cid=14376295887341451713"
+    },
+    {
+      "domain": "remodart.com",
+      "name": "Remodart Corp",
+      "rating": 4.8,
+      "reviews": 26,
+      "category": "General contractor",
+      "mapsUrl": "https://maps.google.com/?cid=6492171761680654179"
+    },
+    {
+      "domain": "bravewarriorsecurity.com",
+      "name": "Brave Warrior Security Services",
+      "rating": 5,
+      "reviews": 24,
+      "category": "Security guard service",
+      "mapsUrl": "https://maps.google.com/?cid=16993192420164315314"
+    },
+    {
+      "domain": "vsaconstruction.com",
+      "name": "VSA Construction",
+      "rating": 4.9,
+      "reviews": 24,
+      "category": "General contractor",
+      "mapsUrl": "https://maps.google.com/?cid=9139274660415948396"
+    },
+    {
+      "domain": "elitehorticulture.com",
+      "name": "Elite Horticulture Services LLC",
+      "rating": 5,
+      "reviews": 14,
+      "category": "Landscaper",
+      "mapsUrl": "https://maps.google.com/?cid=6440519719120443837"
+    },
+    {
+      "domain": "nunezlawoffices.com",
+      "name": "Nunez Law Office, P.A.",
+      "rating": 5,
+      "reviews": 13,
+      "category": "Personal injury attorney",
+      "mapsUrl": "https://maps.google.com/?cid=7987283772166372817"
+    },
+    {
+      "domain": "highwaymasterspaving.com",
+      "name": "Highway Masters Paving",
+      "rating": 5,
+      "reviews": 8,
+      "category": "Paving contractor",
+      "mapsUrl": "https://maps.google.com/?cid=850376031436583599"
+    }
+  ],
+  "gbpTotals": {
+    "count": 18,
+    "reviews": 2741,
+    "minRating": 4.8,
+    "maxRating": 5
+  },
+  "schema": {
+    "total": 24,
+    "localBusiness": 16,
+    "faq": 6,
+    "anyJsonLd": 21,
+    "sitemap": 23,
+    "https": 24
+  },
+  "lighthouse": {
+    "highwaymasterspaving.com": {
+      "desktop": {
+        "performance": 95,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100,
+        "fetchTime": "2026-12-16T23:56:45.427Z"
+      },
+      "mobile": {
+        "performance": 94,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100,
+        "fetchTime": "2026-12-16T23:57:12.234Z"
+      }
+    },
+    "revivetherapyspa.com": {
+      "desktop": {
+        "performance": 40,
+        "accessibility": 97,
+        "bestPractices": 56,
+        "seo": 100,
+        "fetchTime": "2026-12-17T00:14:40.296Z"
+      },
+      "mobile": {
+        "performance": 30,
+        "accessibility": 97,
+        "bestPractices": 57,
+        "seo": 100,
+        "fetchTime": "2026-12-17T00:15:34.979Z"
+      }
+    },
+    "mikitchendesign.com": {
+      "desktop": null,
+      "mobile": {
+        "performance": 75,
+        "accessibility": 94,
+        "bestPractices": 100,
+        "seo": 100,
+        "fetchTime": "2026-12-17T00:18:26.984Z"
+      }
+    },
+    "remodart.com": {
+      "desktop": {
+        "performance": 72,
+        "accessibility": 87,
+        "bestPractices": 78,
+        "seo": 92,
+        "fetchTime": "2026-12-16T23:55:20.536Z"
+      },
+      "mobile": {
+        "performance": 35,
+        "accessibility": 86,
+        "bestPractices": 79,
+        "seo": 92,
+        "fetchTime": "2026-12-16T23:56:04.914Z"
+      }
+    },
+    "fscco.uk": {
+      "desktop": {
+        "performance": 73,
+        "accessibility": 97,
+        "bestPractices": 78,
+        "seo": 100,
+        "fetchTime": "2026-12-16T23:53:56.698Z"
+      },
+      "mobile": {
+        "performance": 42,
+        "accessibility": 97,
+        "bestPractices": 79,
+        "seo": 100,
+        "fetchTime": "2026-12-16T23:54:35.314Z"
+      }
+    },
+    "seabreezebouncers.com": {
+      "desktop": {
+        "performance": 92,
+        "accessibility": 90,
+        "bestPractices": 100,
+        "seo": 100,
+        "fetchTime": "2026-12-16T23:51:14.890Z"
+      },
+      "mobile": {
+        "performance": 76,
+        "accessibility": 90,
+        "bestPractices": 100,
+        "seo": 100,
+        "fetchTime": "2026-12-16T23:51:48.196Z"
+      }
+    },
+    "rideblack.uk": {
+      "desktop": {
+        "performance": 86,
+        "accessibility": 96,
+        "bestPractices": 96,
+        "seo": 100,
+        "fetchTime": "2026-12-16T23:40:55.980Z"
+      },
+      "mobile": {
+        "performance": 85,
+        "accessibility": 94,
+        "bestPractices": 100,
+        "seo": 100,
+        "fetchTime": "2026-12-16T23:41:28.517Z"
+      }
+    },
+    "eternal-city-tours.it": {
+      "desktop": {
+        "performance": 31,
+        "accessibility": 80,
+        "bestPractices": 74,
+        "seo": 92,
+        "fetchTime": "2026-12-16T23:45:17.236Z"
+      },
+      "mobile": {
+        "performance": 35,
+        "accessibility": 72,
+        "bestPractices": 71,
+        "seo": 92,
+        "fetchTime": "2026-12-16T23:46:01.445Z"
+      }
+    },
+    "vsaconstruction.com": {
+      "desktop": {
+        "performance": 67,
+        "accessibility": 84,
+        "bestPractices": 100,
+        "seo": 85,
+        "fetchTime": "2026-12-16T23:46:45.680Z"
+      },
+      "mobile": {
+        "performance": 51,
+        "accessibility": 85,
+        "bestPractices": 100,
+        "seo": 85,
+        "fetchTime": "2026-12-16T23:47:31.965Z"
+      }
+    },
+    "bravewarriorsecurity.com": {
+      "desktop": null,
+      "mobile": null
+    },
+    "cleanifypros.ca": {
+      "desktop": null,
+      "mobile": null
+    },
+    "sunsoutbunsoutpools.com": {
+      "desktop": {
+        "performance": 94,
+        "accessibility": 96,
+        "bestPractices": 100,
+        "seo": 100,
+        "fetchTime": "2026-12-17T00:08:41.985Z"
+      },
+      "mobile": {
+        "performance": 79,
+        "accessibility": 96,
+        "bestPractices": 100,
+        "seo": 100,
+        "fetchTime": "2026-12-17T00:09:05.752Z"
+      }
+    },
+    "mtaaccountants.co.uk": {
+      "desktop": {
+        "performance": 77,
+        "accessibility": 88,
+        "bestPractices": 78,
+        "seo": 92,
+        "fetchTime": "2026-12-16T23:50:04.180Z"
+      },
+      "mobile": {
+        "performance": 24,
+        "accessibility": 88,
+        "bestPractices": 79,
+        "seo": 92,
+        "fetchTime": "2026-12-16T23:50:36.019Z"
+      }
+    },
+    "butlerandrose.com": {
+      "desktop": {
+        "performance": 61,
+        "accessibility": 95,
+        "bestPractices": 78,
+        "seo": 77,
+        "fetchTime": "2026-12-16T23:41:57.742Z"
+      },
+      "mobile": {
+        "performance": 34,
+        "accessibility": 95,
+        "bestPractices": 79,
+        "seo": 77,
+        "fetchTime": "2026-12-16T23:43:28.751Z"
+      }
+    },
+    "goodbackcare.com": {
+      "desktop": {
+        "performance": 64,
+        "accessibility": 76,
+        "bestPractices": 41,
+        "seo": 92,
+        "fetchTime": "2026-12-17T00:00:34.994Z"
+      },
+      "mobile": {
+        "performance": 33,
+        "accessibility": 68,
+        "bestPractices": 43,
+        "seo": 92,
+        "fetchTime": "2026-12-17T00:01:20.337Z"
+      }
+    },
+    "m4roadside.com": {
+      "desktop": {
+        "performance": 55,
+        "accessibility": 86,
+        "bestPractices": 70,
+        "seo": 92,
+        "fetchTime": "2026-12-17T00:01:52.804Z"
+      },
+      "mobile": {
+        "performance": 31,
+        "accessibility": 79,
+        "bestPractices": 68,
+        "seo": 92,
+        "fetchTime": "2026-12-17T00:02:21.487Z"
+      }
+    },
+    "elitehorticulture.com": {
+      "desktop": {
+        "performance": 93,
+        "accessibility": 89,
+        "bestPractices": 100,
+        "seo": 92,
+        "fetchTime": "2026-12-17T00:02:49.171Z"
+      },
+      "mobile": {
+        "performance": 52,
+        "accessibility": 83,
+        "bestPractices": 96,
+        "seo": 92,
+        "fetchTime": "2026-12-17T00:03:14.827Z"
+      }
+    },
+    "virginiavapes.com": {
+      "desktop": {
+        "performance": 53,
+        "accessibility": 93,
+        "bestPractices": 81,
+        "seo": 100,
+        "fetchTime": "2026-12-17T00:12:35.546Z"
+      },
+      "mobile": {
+        "performance": 24,
+        "accessibility": 88,
+        "bestPractices": 82,
+        "seo": 100,
+        "fetchTime": "2026-12-17T00:13:09.827Z"
+      }
+    },
+    "nunezlawoffices.com": {
+      "desktop": {
+        "performance": 77,
+        "accessibility": 92,
+        "bestPractices": 100,
+        "seo": 92,
+        "fetchTime": "2026-12-16T23:48:14.759Z"
+      },
+      "mobile": {
+        "performance": 48,
+        "accessibility": 96,
+        "bestPractices": 96,
+        "seo": 92,
+        "fetchTime": "2026-12-16T23:48:51.424Z"
+      }
+    },
+    "artdecowalkingtours.com": {
+      "desktop": {
+        "performance": 97,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 92,
+        "fetchTime": "2026-12-16T23:39:51.382Z"
+      },
+      "mobile": {
+        "performance": 60,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 92,
+        "fetchTime": "2026-12-16T23:40:20.336Z"
+      }
+    },
+    "infinityweddingdj.com": {
+      "desktop": {
+        "performance": 74,
+        "accessibility": 87,
+        "bestPractices": 74,
+        "seo": 100,
+        "fetchTime": "2026-12-16T23:59:18.284Z"
+      },
+      "mobile": {
+        "performance": 44,
+        "accessibility": 88,
+        "bestPractices": 75,
+        "seo": 100,
+        "fetchTime": "2026-12-16T23:59:57.716Z"
+      }
+    },
+    "lehighfurniture.com": {
+      "desktop": {
+        "performance": 31,
+        "accessibility": 82,
+        "bestPractices": 78,
+        "seo": 92,
+        "fetchTime": "2026-12-16T23:57:36.068Z"
+      },
+      "mobile": {
+        "performance": 11,
+        "accessibility": 73,
+        "bestPractices": 79,
+        "seo": 92,
+        "fetchTime": "2026-12-16T23:58:20.212Z"
+      }
+    },
+    "slidingdoorsrepairfl.com": {
+      "desktop": {
+        "performance": 54,
+        "accessibility": 86,
+        "bestPractices": 74,
+        "seo": 85,
+        "fetchTime": "2026-12-17T00:09:27.905Z"
+      },
+      "mobile": {
+        "performance": 28,
+        "accessibility": 86,
+        "bestPractices": 75,
+        "seo": 85,
+        "fetchTime": "2026-12-17T00:10:59.462Z"
+      }
+    },
+    "displaygroupinc.com": {
+      "desktop": {
+        "performance": 78,
+        "accessibility": 86,
+        "bestPractices": 78,
+        "seo": 92,
+        "fetchTime": "2026-12-17T00:07:10.999Z"
+      },
+      "mobile": {
+        "performance": 42,
+        "accessibility": 86,
+        "bestPractices": 79,
+        "seo": 100,
+        "fetchTime": "2026-12-17T00:07:53.474Z"
+      }
+    }
+  }
+}

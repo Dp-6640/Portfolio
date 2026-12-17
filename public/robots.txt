@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://devendra-patil.vercel.app/sitemap.xml

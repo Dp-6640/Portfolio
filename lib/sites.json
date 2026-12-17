@@ -1,0 +1,36 @@
+{
+  "checked": "2026-12-16",
+  "sites": [
+    { "domain": "highwaymasterspaving.com", "url": "https://highwaymasterspaving.com/", "name": "Highway Masters Paving", "trade": "Paving contractor", "place": "Los Angeles", "platform": null, "featured": 1 },
+    { "domain": "revivetherapyspa.com", "url": "https://www.revivetherapyspa.com/", "name": "Revive Therapy Massage & Spa", "trade": "Massage and spa", "place": "Magnolia, Texas", "platform": "Wix", "featured": 2 },
+    { "domain": "mikitchendesign.com", "url": "https://mikitchendesign.com/", "name": "MI Kitchen Design", "trade": "Kitchen remodelling", "place": "Garden City, Michigan", "platform": "WordPress", "featured": 3 },
+    { "domain": "remodart.com", "url": "https://remodart.com/", "name": "Remodart", "trade": "General contractor", "place": "Marlborough, Massachusetts", "platform": "WordPress", "featured": 4 },
+    { "domain": "fscco.uk", "url": "https://fscco.uk/", "name": "Four Seasons Catering", "trade": "Outside caterer", "place": "Liverpool", "platform": "WordPress", "featured": 5 },
+    { "domain": "seabreezebouncers.com", "url": "https://seabreezebouncers.com/", "name": "Sea Breeze Bouncers", "trade": "Bounce house rentals", "place": "Orange County, California", "platform": "WordPress", "featured": 6 },
+    { "domain": "rideblack.uk", "url": "https://www.rideblack.uk/", "name": "Ride Black", "trade": "Chauffeur service", "place": "London", "platform": null },
+    { "domain": "eternal-city-tours.it", "url": "https://eternal-city-tours.it/", "name": "Eternal City Tours", "trade": "Private tours", "place": "Rome", "platform": "WordPress" },
+    { "domain": "vsaconstruction.com", "url": "https://www.vsaconstruction.com/", "name": "VSA Construction", "trade": "Home remodelling", "place": "North Royalton, Ohio", "platform": "WordPress" },
+    { "domain": "bravewarriorsecurity.com", "url": "https://bravewarriorsecurity.com/", "name": "Brave Warrior Security", "trade": "Security guards", "place": "California and Washington", "platform": "WordPress" },
+    { "domain": "cleanifypros.ca", "url": "https://cleanifypros.ca/en/", "name": "CleanifyPros", "trade": "Home and office cleaning", "place": "Montreal", "platform": "WordPress" },
+    { "domain": "sunsoutbunsoutpools.com", "url": "https://www.sunsoutbunsoutpools.com/", "name": "Suns Out Buns Out Pools", "trade": "Pool cleaning", "place": "Spring, Texas", "platform": "WordPress" },
+    { "domain": "mtaaccountants.co.uk", "url": "https://www.mtaaccountants.co.uk/", "name": "MTA Accountants", "trade": "Accountants", "place": "London", "platform": "WordPress" },
+    { "domain": "butlerandrose.com", "url": "https://butlerandrose.com/", "name": "Butler & Rose Jewellers", "trade": "Fine jewellery, sold online", "place": null, "platform": "Shopify" },
+    { "domain": "goodbackcare.com", "url": "https://www.goodbackcare.com/", "name": "Southeastern Healthcare", "trade": "Chiropractic clinics", "place": "Wilmington, North Carolina", "platform": "WordPress" },
+    { "domain": "m4roadside.com", "url": "https://m4roadside.com/", "name": "M4 Roadside Assistance", "trade": "Roadside assistance", "place": "Dallas", "platform": "WordPress" },
+    { "domain": "elitehorticulture.com", "url": "https://elitehorticulture.com/", "name": "Elite Horticulture", "trade": "Landscaping", "place": "Seattle", "platform": "WordPress" },
+    { "domain": "virginiavapes.com", "url": "https://virginiavapes.com/", "name": "Virginia Vapes & Tobacco", "trade": "Vape shop", "place": "Dumfries, Virginia", "platform": "WordPress" },
+    { "domain": "nunezlawoffices.com", "url": "https://www.nunezlawoffices.com/", "name": "Nunez Law Office", "trade": "Personal injury law", "place": "Fort Myers, Florida", "platform": "Wix" },
+    { "domain": "artdecowalkingtours.com", "url": "https://www.artdecowalkingtours.com/", "name": "Art Deco Walking Tours", "trade": "Walking and bike tours", "place": "Miami Beach", "platform": "Wix" },
+    { "domain": "infinityweddingdj.com", "url": "https://www.infinityweddingdj.com/", "name": "Infinity Entertainment", "trade": "Wedding DJs", "place": "Idaho", "platform": "Wix" },
+    { "domain": "lehighfurniture.com", "url": "https://lehighfurniture.com/", "name": "Smart Rent To Own", "trade": "Furniture and appliance store", "place": "Whitehall, Pennsylvania", "platform": "Shopify" },
+    { "domain": "slidingdoorsrepairfl.com", "url": "https://slidingdoorsrepairfl.com/", "name": "Sliding Door Repair FL", "trade": "Sliding door repair", "place": "Fort Lauderdale", "platform": "WordPress" },
+    { "domain": "displaygroupinc.com", "url": "https://displaygroupinc.com/", "name": "Display Group", "trade": "Retail packaging and displays", "place": null, "platform": "WordPress" }
+  ],
+  "removed": {
+    "sterlingtyres.co.uk": "domain no longer resolves (2026-12-16)",
+    "thedetaildocs.net": "SSL certificate fails (2026-12-16)",
+    "trashcancleaningsolutions.com": "redirects to lightningbinwash.com, another brand",
+    "carameltanatx.com": "farewell page: the business split into two other brands",
+    "aabreastfeeding.com": "owner retired, site says no more consults"
+  }
+}

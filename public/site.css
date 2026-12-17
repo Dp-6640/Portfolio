@@ -1,0 +1,173 @@
+/* Page CSS: only what sits inside a visual and the kit lacks. */
+
+/* rows: a second line under a name */
+.rows .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-small); }
+
+/* picture-develops: the section's one picture, on the split's right column, as tall as the text beside it */
+.develop { margin: 0; border-radius: var(--r-lg); overflow: hidden; height: var(--ly-fit); }
+.develop > img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 0 0; }
+@media (max-width: 1023px) { .develop { height: auto; aspect-ratio: 4 / 3; margin-top: var(--s-7); } }
+
+/* screenshots in tiles and frames start at the top of the page they show */
+.tile__media > img, .frame--shot img { object-position: 50% 0; }
+.frame--shot { margin: 0; border-radius: var(--r-lg); overflow: hidden; background: #fff; height: var(--ly-fit); }
+.frame--shot img { display: block; width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 1023px) { .frame--shot { height: auto; aspect-ratio: 4 / 3; margin-top: var(--s-7); } }
+
+/* the Maps listings: white Maps panels, each whole at the top of a white frame, one at a time (data-peek) */
+.frame--maps { border-radius: var(--r-lg); overflow: hidden; background: #fff; height: var(--ly-fit); }
+.frame--maps > img { display: block; width: 100%; height: 100%; object-fit: contain; object-position: 50% 0; }
+.frame--maps > img[hidden] { display: none; }
+@media (max-width: 1023px) { .frame--maps { height: auto; aspect-ratio: 5 / 4; margin-top: var(--s-7); } }
+
+/* a <picture> (a phone gets its own picture) fills the kit's picture slots as a bare img does */
+.tile__media > picture, .close__media > picture, .frame--shot > picture { display: contents; }
+.tile__media > picture > img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; }
+.close__media > picture > img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: var(--pos, 50% 50%); }
+
+/* client homepages: six on one desktop screen, cut 11:5 from the top; their own 16:10 on a phone */
+#work .tile__media { --tile-ratio: 11 / 5; }
+@media (min-width: 640px) { #work .wrap > .grid { margin-top: var(--card-gap); } }
+@media (max-width: 639px) { #work .tile__media { --tile-ratio: 16 / 10; } }
+
+/* the tools diagram beside the experience rows */
+.panel.panel--tools { --p-h: var(--ly-fit); border-radius: var(--r-lg); background: var(--surface); }
+@media (max-width: 1023px) { .panel.panel--tools { --p-h: 340px; margin-top: var(--s-7); } }
+
+/* at 320 the bar holds the name, the main button and the menu button: the button drops its arrow */
+@media (max-width: 359px) { .nav:not(.is-open) .nav__actions .btn::after, .nav:not(.is-open) .nav__actions .btn > .m-arrow { display: none; } }
+
+/* the quote form and the questions, each on a panel as tall as the words beside it can reach */
+.form-panel, .faq-panel { background: var(--surface); border-radius: var(--r-lg); padding: var(--s-7); min-height: var(--ly-fit); }
+@media (max-width: 1023px) { .form-panel, .faq-panel { min-height: 0; margin-top: var(--s-7); } }
+@media (max-width: 639px) { .form-panel, .faq-panel { padding: var(--s-5); } }
+.faq-panel > .faq__item:last-child { border-bottom: 0; padding-bottom: 0; }
+/* a contact link is as wide as its words, so its underline runs under them and not across the row */
+.ic-row__main > .link { justify-self: start; }
+@media (min-width: 1024px) { #quote textarea { min-height: 200px; } }
+/* every field keeps the line its reason shows in, and the status keeps its line, so an error that appears on
+   submit or clears while typing moves nothing: the button stays under the finger. Each reason fits one line
+   at the narrowest its field gets (154px at 1024, 224px at 320). */
+/* (!important only to outrank the kit's global [hidden] rule; the line stays invisible and unread) */
+#quote .field__error[hidden] { display: block !important; visibility: hidden; }
+#quote .form__status:empty { min-height: 1.5em; }
+
+/* The hero's entrance zooms its photograph to 1.05 under a clip-path. The clip-path hides the overhang but
+   the box still counts as page width, and a phone widens its layout to fit it, which slid the fixed header
+   10px sideways and back while it could be tapped. Clipping the hero's own overflow keeps the page at the
+   screen's width (the kit does the same for its word and editorial heroes). */
+.hero--photo { overflow-x: clip; }
+
+/* a phone: a split's words fill its first screen, its picture or panel the whole of its second */
+@media (max-width: 639px) {
+  .g2m :is(.develop, .frame--shot, .frame--maps, .form-panel, .faq-panel) { height: 100%; min-height: 0; aspect-ratio: auto; margin-top: 0; }
+  .g2m .panel.panel--tools { --p-h: 100%; height: 100%; margin-top: 0; }
+  /* a Maps panel whole at its own width, on white like Maps itself */
+  .g2m .frame--maps > img { object-fit: contain; object-position: 50% 0; }
+  /* the tall phone report fills its frame without setting the row height */
+  .g2m .frame--shot { position: relative; }
+  .g2m .frame--shot img { position: absolute; inset: 0; }
+}
+
+/* an upright tablet: the six sites (.g2t) take two screens as on a phone, three on each, the last
+   of each three down to its screen's foot; a split with one picture (.fit-t) stays one screen, its
+   picture taking what the words leave, cut from the top of the page it shows. */
+@media (min-width: 640px) and (max-width: 1023px) {
+  main > :is(section, .section).g2t { --h: 2; }
+  main > :is(section, .section).g2t > :is(.wrap, .container) { display: grid; grid-template-rows: minmax(0, 1fr) minmax(0, 1fr); row-gap: calc(var(--padt) + var(--padb) + var(--bar)); }
+  #work.g2t .wrap > .grid:last-child { margin-top: 0; }
+  #work.g2t .group > .grid { flex: 1 1 auto; min-height: 0; grid-template-rows: auto minmax(0, 1fr); }
+  #work.g2t .group > .grid > .tile:last-child { grid-template-rows: minmax(0, 1fr) auto auto; align-content: stretch; }
+  #work.g2t .group > .grid > .tile:last-child .tile__media { aspect-ratio: auto; min-height: 0; }
+  #work.g2t .group > .grid > .tile:last-child .tile__media img { position: absolute; inset: 0; }
+  main > :is(section, .section).fit-t > :is(.wrap, .container) { grid-template-rows: auto minmax(0, 1fr); }
+  .fit-t :is(.develop, .frame--shot, .frame--maps) { position: relative; height: auto; min-height: 0; aspect-ratio: auto; margin-top: var(--s-6); }
+  .fit-t :is(.develop, .frame--shot, .frame--maps) img { position: absolute; inset: 0; object-fit: cover; object-position: 50% 0; }
+  /* a Maps panel in a short strip: from the foot of its photo through the name, stars and category */
+  .fit-t .frame--maps img { object-position: 50% 20%; }
+  /* the questions, like the form, lie on the page's own lines here: stacked under the heading a grey
+     panel would be a band across the section holding only text */
+  .faq-panel { background: none; padding: 0; margin-top: var(--s-6); border-radius: 0; }
+  .panel.panel--tools { --p-h: 300px; margin-top: var(--s-6); }
+  /* the form lies on the page's own lines here, so its two-up row meets the edges */
+  .form-panel { background: none; padding: 0; margin-top: var(--s-6); border-radius: 0; }
+}
+
+/* the work's second screen ends on the last site, down to the section's foot (phone and tablet) */
+@media (max-width: 1023px) {
+  #work .wrap > .grid:last-child { height: 100%; grid-template-rows: auto minmax(0, 1fr); }
+  #work .wrap > .grid:last-child > .tile:last-child { grid-template-rows: minmax(0, 1fr) auto auto; align-content: stretch; }
+  #work .wrap > .grid:last-child > .tile:last-child .tile__media { aspect-ratio: auto; min-height: 0; }
+  #work .wrap > .grid:last-child > .tile:last-child .tile__media img { position: absolute; inset: 0; }
+}
+
+/* the archive table on /work */
+.table-wrap { overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; font-size: var(--t-small); font-variant-numeric: tabular-nums; }
+.table th, .table td { text-align: left; padding: var(--s-3) var(--s-4) var(--s-3) 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.table th { font-weight: 500; color: var(--muted); }
+/* the last column ends on the page's right line (and the listings fit a 342px phone column with no sideways scroll) */
+.table :is(th, td):last-child { padding-right: 0; }
+.table td.num, .table th.num { text-align: right; }
+.table td a { white-space: nowrap; }
+/* a phone: the listings drop their category; the six score columns scroll sideways in their own box */
+@media (max-width: 639px) {
+  .table .opt { display: none; }
+  .table--wide { min-width: 600px; }
+}
+
+/* /work is an archive, not a run of screens: each section is at least a screen and grows with its list */
+main.archive > section.section { height: auto; min-height: 100vh; min-height: 100svh; }
+main.archive > section.section > .wrap { height: auto; }
+
+/* the 404: the client sites on phones under the way back */
+.frame--strip { position: relative; margin: var(--s-8) 0 0; border-radius: var(--r-lg); overflow: hidden; background: var(--surface); }
+.frame--strip > picture { display: contents; }
+.frame--strip img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: 50% 0; }
+@media (max-width: 1023px) { .frame--strip { flex: none; height: 360px; } }
+
+/* ---------------------------------------------------------------- on a phone
+   The page is drawn under the notch (viewport-fit=cover in app/layout.tsx), so on a phone turned
+   sideways the side insets (44-59px on a notched iPhone) can pass the 48px gutter. Only a touch
+   screen turned sideways has side insets, so only there does the gutter become max(); tablets and
+   small laptop windows keep the kit's plain 48px token. */
+@media (min-width: 640px) and (max-width: 1023px) and (orientation: landscape) and (pointer: coarse) {
+  :root { --gut: max(48px, env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px)); }
+}
+/* on a phone the kit makes every footer link a 44px flex box but never centres it, which left the GitHub and
+   LinkedIn marks 13px left of their round buttons' centre */
+.socials a { justify-content: center; }
+/* no grey flash over a tapped link or button: each control shows its own press instead */
+html { -webkit-tap-highlight-color: transparent; }
+/* controls never double-tap to zoom, so a tap clicks at once (pinch zoom still works) */
+:is(a, button, summary, label) { touch-action: manipulation; }
+/* a long press on a button does not select its label or open the link callout (text links and
+   addresses stay selectable) */
+:is(.btn, button) { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+/* scrolling the open menu or the scores table stops at its own end, not the page behind it */
+.nav.is-open .nav__links { overscroll-behavior: contain; }
+.table-wrap { overscroll-behavior-x: contain; }
+
+/* A tap sets :hover and leaves it on until the next tap somewhere else. The kit keeps its moves and
+   zooms for a mouse; its colour and underline changes are not gated, so on a touch screen a tapped
+   button stays a shade lighter, the hero's text action keeps a grey box and a tapped link keeps its
+   drawn underline. Without a fine pointer these put the resting look back; the press (:active) and
+   keyboard focus still show. */
+@media not all and (hover: hover) and (pointer: fine) {
+  html:not([data-motion="off"]) .btn--primary:hover:not(:active) { background: var(--action); }
+  html[data-buttons="arrow"]:not([data-motion="off"]) .btn--secondary:hover:not(:active) {
+    background: none; border-color: transparent; text-decoration-color: var(--line-strong);
+  }
+  html:not([data-motion="off"]) :is(a.link, p a:not([class])):hover:not(:focus-visible) {
+    background-size: 0% 1px, 100% 1px; background-position: right 0 bottom 0, 0 100%;
+  }
+  html:not([data-motion="off"]) .footer ul a:hover:not(:focus-visible) {
+    background-size: 0% 1px, 0% 1px; background-position: right 0 bottom 0, 0 100%; color: inherit;
+  }
+  .nav__link:hover:not(:focus-visible)::before,
+  .nav__item:hover:not(:focus-within) > .nav__link::before { transform: scaleX(0); transform-origin: right; }
+  .socials a:hover { border-color: var(--line); }
+  html:not([data-motion="off"]) .field :is(input, textarea):hover:not(:focus, [aria-invalid="true"]) { border-color: var(--line-strong); }
+  /* the tap's own feedback on a link that is not a button: it dims while the finger is down */
+  a:not(.btn):active { opacity: .64; }
+}
